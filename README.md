@@ -7,6 +7,8 @@
 
 # Crema Lab
 
+**Live demo: https://alpegoat.github.io/crema-lab/**
+
 An interactive, in-browser simulation of a bean-to-cup espresso machine. You can power it on, pick a one-touch recipe, tune the coffee, water and milk, and watch every cup brew in real time, with animation and sound.
 
 ## What it is

@@ -119,6 +119,7 @@ npm run test     # Run Vitest unit tests for src/simulation/ (if configured)
 ```
 
 - Always run `npm run build` after code changes to verify TypeScript types and bundling before finishing a task.
+- **Deployment:** every push to `main` runs `.github/workflows/deploy.yml` (npm ci → test → build) and publishes `dist/` to GitHub Pages at https://alpegoat.github.io/crema-lab/. Production builds use `base: '/crema-lab/'` (set in `vite.config.ts` for `command === 'build'`), so reference public assets with root paths (`/favicon.svg`) and let Vite prefix them; the dev server still serves from `/`.
 
 ---
 
