@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="345" height="80" viewBox="0 0 345 80" role="img" aria-label="Crema Lab">
+  <title>Crema Lab</title>
+  <g transform="translate(4 4) scale(2.25)">
+    <path d="M4 6 L28 2 L28 26 L4 30 Z" fill="#0b4fff"/>
+    <ellipse cx="16" cy="16" rx="5.6" ry="8.4" fill="none" stroke="#f0efe3" stroke-width="2.2" transform="rotate(28 16 16)"/>
+    <path d="M12.6 9.4c3.6 2.6.6 9 6.8 13.2" fill="none" stroke="#f0efe3" stroke-width="2.2" stroke-linecap="round"/>
+  </g>
+  <text x="96" y="57" fill="#232323" font-family="'Inter Tight', 'Helvetica Neue', Arial, sans-serif" font-size="54" font-weight="500" letter-spacing="-2.4">crema lab</text>
+</svg>
