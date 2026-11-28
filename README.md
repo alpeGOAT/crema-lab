@@ -1,8 +1,10 @@
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="docs/logo-dark.svg">
-    <img src="docs/logo.svg" alt="Crema Lab" width="300">
-  </picture>
+  <a href="https://alpegoat.github.io/crema-lab/" title="Open the live Crema Lab site">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="docs/logo-dark.svg">
+      <img src="docs/logo.svg" alt="Crema Lab — open the live site" width="300">
+    </picture>
+  </a>
 </p>
 
 # Crema Lab
