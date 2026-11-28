@@ -21,7 +21,7 @@ export function AnnouncementBar() {
   return (
     <div className="relative bg-brand px-12 py-2.5 text-center text-[15px] font-semibold tracking-[-0.01em] text-oat">
       <a href="#machine" className="hover:underline">
-        The Magnifica Plus simulator is live — brew your first virtual espresso <span aria-hidden="true">→</span>
+        Crema Lab is live — brew your first virtual espresso <span aria-hidden="true">→</span>
       </a>
       <button
         type="button"
